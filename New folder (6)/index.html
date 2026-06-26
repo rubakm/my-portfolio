@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Rubak M | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Manrope,sans-serif;
+background:linear-gradient(180deg,#fbf8f2,#efe6d7);
+color:#2c2925;
+overflow-x:hidden;
+}
+header{
+position:fixed;top:0;left:0;width:100%;
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 8%;
+background:rgba(255,255,255,.75);
+backdrop-filter:blur(18px);
+z-index:1000;
+}
+.logo{font:700 30px "Playfair Display";color:#b88b45}
+nav a{text-decoration:none;color:#2c2925;margin-left:24px;font-weight:700}
+.hero{
+min-height:100vh;
+display:grid;
+grid-template-columns:1.1fr .9fr;
+align-items:center;
+padding:120px 8% 80px;
+gap:50px;
+}
+h1{
+font:700 clamp(3rem,7vw,6rem) "Playfair Display";
+line-height:1.05;
+}
+.gold{
+background:linear-gradient(135deg,#b88b45,#e5c98d);
+-webkit-background-clip:text;
+color:transparent;
+}
+.subtitle{margin:20px 0;font-size:1.25rem;color:#6b645b}
+.card{
+background:rgba(255,255,255,.7);
+border-radius:26px;
+padding:28px;
+box-shadow:0 25px 60px rgba(0,0,0,.08);
+transition:.35s;
+}
+.card:hover{
+transform:translateY(-10px) rotateX(3deg);
+}
+.photo-wrap{display:flex;justify-content:center;perspective:1200px}
+.photo{
+width:min(420px,90%);
+aspect-ratio:4/5;
+object-fit:cover;
+border-radius:30px;
+box-shadow:0 40px 90px rgba(0,0,0,.15);
+transition:.5s;
+animation:float 5s ease-in-out infinite;
+}
+.photo:hover{transform:rotateY(10deg) scale(1.03)}
+@keyframes float{
+50%{transform:translateY(-12px)}
+}
+.btn{
+display:inline-block;margin-top:28px;
+padding:16px 34px;border-radius:999px;
+background:linear-gradient(135deg,#b88b45,#e5c98d);
+color:#222;text-decoration:none;font-weight:800;
+}
+section{padding:90px 8%}
+h2{font:700 2.8rem "Playfair Display";margin-bottom:30px}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:24px;
+}
+.reveal{opacity:0;transform:translateY(40px);transition:1s}
+.reveal.show{opacity:1;transform:none}
+footer{text-align:center;padding:40px;color:#6b645b}
+@media(max-width:900px){
+.hero{grid-template-columns:1fr;text-align:center}
+nav{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">RUBAK M</div>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#startup">Startup</a>
+<a href="#vision">Vision</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="reveal">
+<h1>Building the Future with <span class="gold">AI & Electronics</span></h1>
+<p class="subtitle">
+I'm Rubak M, a BS in Electronic Systems student at IIT Madras and the founder of Solzen. I'm passionate about building products at the intersection of AI, Electronics, and Software Engineering. I enjoy turning ideas into real-world solutions through technology, design, and innovation.
+</p>
+<div class="card">
+My mission is to combine Artificial Intelligence, Electronics, and thoughtful product design to create technology that reaches millions of people.
+</div>
+<a href="#about" class="btn">Explore Portfolio</a>
+</div>
+
+<div class="photo-wrap reveal">
+<img src="profile.png" class="photo" alt="Rubak M">
+</div>
+</section>
+
+<section id="about" class="reveal">
+<h2>About Me</h2>
+<div class="grid">
+<div class="card"><h3>Education</h3><br>
+<b>Pursuing a Bachelor of Science in Electronic Systems (2026 – Present) @ Indian Institute of Technology Madras.</b> 
+ And the degree in focused on electronics, programming, embedded systems, and AI while applying these concepts to build innovative products and startup solutions.</div>
+<div class="card"><h3>Focus</h3><br>My focus lies at the intersection of <b> Artificial Intelligence, Electronic Systems, and Product Engineering</b>. I'm passionate about designing intelligent software, exploring embedded technologies, and building impactful digital products that solve real-world problems.  s</div>
+<div class="card"><h3>Goal</h3><br>My ambition is to build a world-class technology company that develops intelligent, user-centric products. I strive to combine innovation, engineering, and design to create solutions that positively impact millions of people around the world..</div>
+</div>
+</section>
+
+<section id="skills" class="reveal">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card">Artificial Intelligence</div>
+<div class="card">Python</div>
+<div class="card">Web Development</div>
+<div class="card">Electronics</div>
+<div class="card">UI/UX</div>
+<div class="card">Startup Building</div>
+</div>
+</section>
+
+<section id="startup" class="reveal">
+<h2>Startup</h2>
+<div class="card">
+<b>Solzen</b><br><br>
+Solzen is an AI-first technology startup focused on building intelligent software that solves real-world problems. Our mission is to combine Artificial Intelligence, Electronics, and innovative product design to create solutions that are simple, accessible, and impactful. We believe technology should empower people, improve communication, and make everyday life more efficient through meaningful innovation.
+<h2> </h2>
+<div class="card">
+<b>ELEVA</b><br><br>
+ELEVA is an AI-first EdTech platform built to modernize tuition centers and coaching institutes. It provides intelligent tools for personalized learning, AI-generated assessments, student performance analytics, attendance, communication, and institute management—all within a single platform. Our mission is to empower educators with technology and create a smarter, more engaging learning experience for every student.
+<h2> </h2>
+<div class="card">
+<b>BRIDGE.AI</b><br><br>
+BRIDGE.AI is a real-time AI communication platform designed to eliminate language barriers. It combines speech recognition, machine translation, and natural language processing to deliver accurate, real-time multilingual conversations. Our vision is to make communication effortless, allowing people and businesses to connect without language limitations.
+
+</div>
+
+
+</section>
+
+<section id="vision" class="reveal">
+<h2>Vision 2030</h2>
+<div class="card">
+By 2030, my vision is to build Solzen into one of India's leading AI and technology companies, recognized for creating intelligent, human-centered products. Through innovation in Artificial Intelligence, Electronics, and Education Technology, I aim to develop solutions that make a meaningful impact on millions of lives worldwide.
+</div>
+</section>
+
+
+<section id="contact" class="reveal">
+    <h2>Contact</h2>
+
+    <div class="card">
+
+        <h3>Let's Connect</h3>
+
+        <p>
+            📧 Email:
+            <a href="mailto:mrubak2009@gmail.com">
+                mrubak2009@gmail.com
+            </a>
+        </p>
+
+        <br>
+
+        <p>
+            📱 Phone:
+            <a href="tel:+917904063434">
+                +91 79040 63434
+            </a>
+        </p>
+
+        <br>
+
+        <p>
+            💼 LinkedIn:
+            <a href="https://www.linkedin.com/in/mrubak" target="_blank">
+                Visit My LinkedIn
+            </a>
+        </p>
+ <br>
+   
+<p>📍 Chennai, Tamil Nadu, India
+</p>
+
+</div>
+</section>
+
+<footer>© 2026 Rubak M</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add("show");});
+},{threshold:.15});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+window.addEventListener("scroll",()=>{
+const y=window.scrollY;
+const img=document.querySelector(".photo");
+if(img){
+img.style.transform=`translateY(${y*0.08}px) rotateY(${Math.min(y/40,10)}deg)`;
+}
+});
+</script>
+
+</body>
+</html> 
